@@ -1,0 +1,12 @@
+squared_error,best,sqrt
+squared_error,best,log2
+squared_error,random,sqrt
+squared_error,random,log2
+absolute_error,best,sqrt
+absolute_error,best,log2
+absolute_error,random,sqrt
+absolute_error,random,log2
+poisson,best,sqrt
+poisson,best,log2
+poisson,random,sqrt
+poisson,random,log2
